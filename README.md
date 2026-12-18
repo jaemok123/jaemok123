@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=JAEMOK&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Development%20%7C%20Unity%20%7C%20C%23%20%7C%20AI%20Study&descAlignY=58&descSize=18)
+![JAEMOK - Unity Game Developer](./assets/banner.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C%20I%27m%20JAEMOK;I%20make%20games%20with%20Unity%20%26%20C%23;Currently%20studying%20AI%20%26%20algorithms)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EE7F45&center=true&vCenter=true&width=700&lines=Hi%2C%20I%27m%20JAEMOK;I%20make%20games%20with%20Unity%20%26%20C%23;Currently%20studying%20AI%20%26%20algorithms)
 
 </div>
 
@@ -113,4 +113,4 @@ Algorithms          Game AI (Minimax)       Deep Learning / RL Basics
   </a>
 </p>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=120&section=footer)
+![2 to 2048](./assets/footer.svg)
