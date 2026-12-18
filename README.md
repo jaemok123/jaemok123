@@ -8,12 +8,6 @@
 
 ---
 
-## 활동
-
-![3D 잔디 그래프](./profile-3d-contrib/profile-night-view.svg)
-
----
-
 ## 관심 분야
 
 ```text
